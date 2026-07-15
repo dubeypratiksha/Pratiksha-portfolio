@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pratiksha Dubey — Software Developer</title>
+  <meta name="description" content="Pratiksha Dubey — MCA Student at NIT Kurukshetra. Java Developer learning Spring Boot, PostgreSQL and REST APIs, currently expanding into frontend development.">
+  <meta name="theme-color" content="#0d0d0d">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%23ff5b1f%22>PD</text></svg>">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;0,900;1,600&family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================= -->
+  <!-- CUSTOM CURSOR GLOW             -->
+  <!-- ============================= -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ============================= -->
+  <!-- PAGE LOAD PRELOADER            -->
+  <!-- ============================= -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-mark">
+      <span>P</span><span>D</span>
+    </div>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+
+  <!-- ============================= -->
+  <!-- NAVIGATION                     -->
+  <!-- ============================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo" aria-label="Pratiksha Dubey — home">
+        <span class="logo-mark">PD</span>
+        <span class="logo-full">Pratiksha&nbsp;Dubey</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home" class="nav-link active-link" data-section="home"><span>Home</span></a>
+        <a href="#about" class="nav-link" data-section="about"><span>About</span></a>
+        <a href="#skills" class="nav-link" data-section="skills"><span>Skills</span></a>
+        <a href="#projects" class="nav-link" data-section="projects"><span>Projects</span></a>
+        <a href="#experience" class="nav-link" data-section="experience"><span>Experience</span></a>
+        <a href="#education" class="nav-link" data-section="education"><span>Education</span></a>
+        <a href="#certificates" class="nav-link" data-section="certificates"><span>Certificates</span></a>
+        <a href="#resume" class="nav-link" data-section="resume"><span>Resume</span></a>
+        <a href="#contact" class="nav-link" data-section="contact"><span>Contact</span></a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Open search" aria-expanded="false" aria-controls="searchOverlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search overlay -->
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="searchInput" placeholder="Search sections — projects, skills, contact…" autocomplete="off">
+      <button class="icon-btn" id="searchClose" aria-label="Close search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <ul class="search-results" id="searchResults"></ul>
+  </div>
+
+  <main id="top">
+
+    <!-- ============================= -->
+    <!-- 1. HERO                        -->
+    <!-- ============================= -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="grad-orb orb-1"></div>
+        <div class="grad-orb orb-2"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <!-- Floating brace / code-inspired shapes -->
+      <div class="floating-shapes" aria-hidden="true">
+        <span class="shape shape-brace-1">{</span>
+        <span class="shape shape-brace-2">}</span>
+        <span class="shape shape-semicolon">;</span>
+        <span class="shape shape-arrow">&lt;/&gt;</span>
+        <span class="shape shape-dot dot-1"></span>
+        <span class="shape shape-dot dot-2"></span>
+        <span class="shape shape-ring"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy reveal-up">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Hello, I'm</p>
+          <h1 class="hero-title">Pratiksha<br><span class="text-accent">Dubey</span></h1>
+
+          <div class="hero-role">
+            <span class="role-static">MCA Student · NIT Kurukshetra</span>
+            <span class="role-typing" id="typingRole" aria-live="polite"></span>
+          </div>
+
+          <p class="hero-intro">
+           I'm an aspiring Software Developer with a passion for building practical, efficient applications. I enjoy coding in C++ and continuously expanding my skills in Java, Spring Boot, and PostgreSQL through hands-on projects. I'm also familiar with Docker, DBeaver, and Bruno, and I'm committed to writing clean code, solving real-world problems, and growing as a developer.
+          </p>
+
+          <div class="hero-console" aria-hidden="true">
+            <div class="console-dots"><span></span><span></span><span></span></div>
+            <div class="console-body">
+              <p><span class="console-prompt">&gt;</span> <span id="consoleLine"></span><span class="console-caret">|</span></p>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="Fresher_FullStack_Developer_Resume.docx" class="btn btn-outline" download>
+              <span>Download Resume</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 21h14"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-up delay-2">
+          <div class="photo-frame">
+            <div class="photo-placeholder">
+          <img src="profile-2.0.png" alt="Pratiksha Dubey" class="profile-photo">
+             </div>
+            <div class="photo-badge badge-top">
+              <strong>Software</strong><small>Developer</small>
+            </div>
+            <div class="photo-badge badge-bottom">
+              <strong>Spring&nbsp;Boot</strong><small>+ PostgreSQL</small>
+            </div>
+            <div class="photo-glow"></div>
+          </div>
+        </div>
+      </div>
+
+      <button class="scroll-indicator" id="scrollIndicator" aria-label="Scroll to About section">
+        <span class="scroll-text">Scroll</span>
+        <span class="scroll-line"><span class="scroll-dot"></span></span>
+      </button>
+    </section>
+
+    <!-- ============================= -->
+    <!-- 2. ABOUT                       -->
+    <!-- ============================= -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow"><span class="eyebrow-line"></span>About Me</p>
+          <h2 class="section-title">Building the backend logic, <span class="text-accent">now learning the front.</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal-up">
+            <p>
+              I'm a Master of Computer Applications student at NIT Kurukshetra, focused on
+              designing dependable backend systems. Most of my work lives in Java and Spring
+              Boot — writing REST APIs, modelling data in PostgreSQL, and thinking carefully
+              about how services should behave under real conditions.
+            </p>
+            <p>
+              Lately, I've started closing the loop by learning HTML, CSS and JavaScript, so
+              I can carry an idea all the way from schema to screen. This site is part of that
+              practice — built by hand, section by section.
+            </p>
+
+            <div class="objective-card">
+              <h3>Career Objective</h3>
+              <p>To grow into a full-stack engineer who ships dependable, well-tested backend
+                services and pairs them with interfaces that are just as considered — starting
+                with a strong foundation in Java/Spring Boot and building outward.</p>
+            </div>
+
+            <div class="interests">
+              <h3>Beyond the Code</h3>
+              <ul class="interest-tags">
+                <li>System Design</li>
+                <li>DSA Practice</li>
+                <li>Open Source</li>
+                <li>Tech Reading</li>
+                <li>UI Curiosity</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-side reveal-up delay-2">
+            <div class="stats-grid">
+              <div class="stat-card">
+                <span class="stat-num" data-count="8">0</span>
+                <span class="stat-label">Projects Built</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num" data-count="12">0</span>
+                <span class="stat-label">Technologies</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num" data-count="150">0</span>
+                <span class="stat-label">Problems Solved</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num" data-count="220">0</span>
+                <span class="stat-label">GitHub Commits</span>
+              </div>
+            </div>
+
+            <div class="mini-timeline">
+              <div class="mini-timeline-item">
+                <span class="mt-dot"></span>
+                <div>
+                  <strong>2025 — Present</strong>
+                  <p>MCA, NIT Kurukshetra</p>
+                </div>
+              </div>
+              <div class="mini-timeline-item">
+                <span class="mt-dot"></span>
+                <div>
+                  <strong>2022 — 2025</strong>
+                  <p>Bachelor's of Computer Applications</p>
+                </div>
+              </div>
+              <div class="mini-timeline-item">
+                <span class="mt-dot"></span>
+                <div>
+                  <strong>Ongoing</strong>
+                  <p>Self-taught Frontend Development</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- 3. SKILLS                      -->
+    <!-- ============================= -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Skills</p>
+          <h2 class="section-title">A backend-first <span class="text-accent">toolkit.</span></h2>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-card reveal-up">
+            <div class="skill-card-head">
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <h3>Frontend</h3>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-row"><span>HTML</span><span class="skill-pct">85%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="85"></div></div>
+              </li>
+              <li>
+                <div class="skill-row"><span>CSS</span><span class="skill-pct">80%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="80"></div></div>
+              </li>
+              <li>
+                <div class="skill-row"><span>JavaScript</span><span class="skill-pct">65%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="65"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal-up delay-1">
+            <div class="skill-card-head">
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+              </span>
+              <h3>Backend</h3>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-row"><span>C++</span><span class="skill-pct">90%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="90"></div></div>
+              </li>
+               <li>
+                <div class="skill-row"><span>Java</span><span class="skill-pct">70%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="70"></div></div>
+              </li>
+              <li>
+                <div class="skill-row"><span>Spring Boot</span><span class="skill-pct">75%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="75"></div></div>
+              </li>
+              <li>
+                <div class="skill-row"><span>REST API</span><span class="skill-pct">65%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="65"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal-up delay-2">
+            <div class="skill-card-head">
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
+              </span>
+              <h3>Database</h3>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-row"><span>MySQL</span><span class="skill-pct">85%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="85"></div></div>
+              </li>
+              <li>
+                <div class="skill-row"><span>PostgreSQL</span><span class="skill-pct">65%</span></div>
+                <div class="progress-track"><div class="progress-fill" data-width="78"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal-up delay-3">
+            <div class="skill-card-head">
+              <span class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14.7 6.3a1 1 0 0 0 1.4 0l1.6-1.6a1 1 0 0 0 0-1.4l-1.6-1.6a1 1 0 0 0-1.4 0L13.1 3.3a1 1 0 0 0 0 1.4z"/><path d="m18.5 8.5-9 9"/><path d="M6 22 2 18l3-3 4 4z"/></svg>
+              </span>
+              <h3>Tools</h3>
+            </div>
+            <div class="tool-chip-grid">
+              <span class="tool-chip">Git</span>
+              <span class="tool-chip">GitHub</span>
+              <span class="tool-chip">VS Code</span>
+              <span class="tool-chip">IntelliJ</span>
+              <span class="tool-chip">Docker</span>
+              <span class="tool-chip">DBeaver</span>
+              <span class="tool-chip">Bruno</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- 4. PROJECTS                    -->
+    <!-- ============================= -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Selected Work</p>
+          <h2 class="section-title">Projects worth <span class="text-accent">a closer look.</span></h2>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card reveal-up">
+            <div class="project-media">
+              <div class="project-thumb thumb-a">
+                <span class="thumb-glyph">₹</span>
+              </div>
+              <span class="project-status status-progress">In Progress</span>
+            </div>
+            <div class="project-body">
+              <h3>AI-Expense Tracker</h3>
+             <p>
+                An AI-driven financial management application built to transform everyday
+                expense tracking into meaningful financial insights. The platform combines
+                intelligent expense categorization, predictive analytics, personalized budget
+                recommendations, and powerful data visualizations to empower smarter financial
+                decisions.
+            </p>
+              <div class="tech-tags">
+                <span>Spring Boot</span><span>PostgreSQL</span><span>REST API</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="link-btn" aria-disabled="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.2 1.18.93-.26 1.92-.39 2.91-.39.99 0 1.98.13 2.91.39 2.22-1.49 3.2-1.18 3.2-1.18.63 1.59.23 2.76.11 3.05.75.81 1.2 1.84 1.2 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.8.55A11.51 11.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+                  <span>Code</span>
+                </a>
+                <span class="link-btn link-btn-muted">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  <span>Building…</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- <article class="project-card reveal-up delay-1">
+            <div class="project-media">
+              <div class="project-thumb thumb-b">
+                <span class="thumb-glyph">🎓</span>
+              </div>
+              <span class="project-status status-done">Completed</span>
+            </div>
+            <div class="project-body">
+              <h3>Student Management System</h3>
+              <p>A full CRUD platform for managing student records, attendance and grades,
+                with role-based access for admins and faculty.</p>
+              <div class="tech-tags">
+                <span>Java</span><span>Spring Boot</span><span>MySQL</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="link-btn">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.2 1.18.93-.26 1.92-.39 2.91-.39.99 0 1.98.13 2.91.39 2.22-1.49 3.2-1.18 3.2-1.18.63 1.59.23 2.76.11 3.05.75.81 1.2 1.84 1.2 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.8.55A11.51 11.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+                  <span>Code</span>
+                </a>
+                <a href="#" class="link-btn link-btn-solid">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article> -->
+
+          <article class="project-card reveal-up delay-2">
+            <div class="project-media">
+              <div class="project-thumb thumb-c">
+                <span class="thumb-glyph">📊</span>
+              </div>
+              <span class="project-status status-done">Completed</span>
+            </div>
+            <div class="project-body">
+              <h3>Data Analytics Dashboard</h3>
+              <p>An interactive dashboard that aggregates raw datasets into digestible
+                charts and summaries for quick, data-driven decisions.</p>
+              <div class="tech-tags">
+                <span>Java</span><span>PostgreSQL</span><span>REST API</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="link-btn">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.2 1.18.93-.26 1.92-.39 2.91-.39.99 0 1.98.13 2.91.39 2.22-1.49 3.2-1.18 3.2-1.18.63 1.59.23 2.76.11 3.05.75.81 1.2 1.84 1.2 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.8.55A11.51 11.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+                  <span>Code</span>
+                </a>
+                <a href="#" class="link-btn link-btn-solid">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- 5. EXPERIENCE                  -->
+    <!-- ============================= -->
+    <section class="experience" id="experience">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Experience</p>
+          <h2 class="section-title">Where I've <span class="text-accent">put it into practice.</span></h2>
+        </div>
+
+        <div class="exp-timeline">
+          <div class="exp-item reveal-up">
+            <div class="exp-marker"></div>
+            <div class="exp-card">
+              <span class="exp-date">2025 — Present</span>
+              <h3>Full stack Intern</h3>
+              <p class="exp-org">Independent / Academic Projects</p>
+              <p>Designing and building REST services in Spring Boot, modelling schemas in
+                PostgreSQL, and writing integration tests to keep endpoints predictable
+                under change.</p>
+            </div>
+          </div>
+          <div class="exp-item reveal-up delay-1">
+            <div class="exp-marker"></div>
+            <div class="exp-card">
+              <span class="exp-date">2024</span>
+              <h3>Teaching Assistant — Data Structures</h3>
+              <p class="exp-org">NIT Kurukshetra</p>
+              <p>Guided first-year students through core data structures and algorithms,
+                translating dense theory into working Java code during lab sessions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- 6. EDUCATION                   -->
+    <!-- ============================= -->
+    <section class="education" id="education">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Education</p>
+          <h2 class="section-title">The academic <span class="text-accent">groundwork.</span></h2>
+        </div>
+
+        <div class="edu-timeline">
+          <div class="edu-item reveal-up">
+            <div class="edu-year">2025 — 2028</div>
+            <div class="edu-dot"></div>
+            <div class="edu-content">
+              <h3>Master of Computer Applications (MCA)</h3>
+              <p class="edu-org">NIT Kurukshetra</p>
+              <p>Coursework centred on advanced data structures, database systems,
+                distributed systems and software engineering practice.</p>
+            </div>
+          </div>
+          <div class="edu-item reveal-up delay-1">
+            <div class="edu-year">2022 — 2025</div>
+            <div class="edu-dot"></div>
+            <div class="edu-content">
+              <h3>Bachelor's Degree, Computer Applications</h3>
+              <p class="edu-org">Prestige College Rajgarh(Madhya Pradesh)</p>
+              <p>Built the foundation in programming, databases and web basics that MCA
+                later expanded into backend specialisation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- 7. CERTIFICATES                -->
+    <!-- ============================= -->
+    <section class="certificates" id="certificates">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Certifications</p>
+          <h2 class="section-title">Verified <span class="text-accent">learning.</span></h2>
+        </div>
+
+        <div class="cert-grid">
+          <div class="cert-card reveal-up">
+            <div class="cert-image"><span>Data Anylatics</span></div>
+            <h3>Data Analysis • Visualization • Statistics</h3>
+            <p class="cert-org">Issuing Organisation</p>
+            <a href="#" class="cert-btn">View Certificate</a>
+          </div>
+          <div class="cert-card reveal-up delay-1">
+            <div class="cert-image"><span>SB</span></div>
+            <h3>Spring Boot &amp; REST APIs</h3>
+            <p class="cert-org">Issuing Organisation</p>
+            <a href="#" class="cert-btn">View Certificate</a>
+          </div>
+          <div class="cert-card reveal-up delay-2">
+            <div class="cert-image"><span>SQL</span></div>
+            <h3>PostgreSQL for Developers</h3>
+            <p class="cert-org">Issuing Organisation</p>
+            <a href="#" class="cert-btn">View Certificate</a>
+          </div>
+          <div class="cert-card reveal-up delay-3">
+            <div class="cert-image"><span>GIT</span></div>
+            <h3>Version Control with Git &amp; GitHub</h3>
+            <p class="cert-org">Issuing Organisation</p>
+            <a href="#" class="cert-btn">View Certificate</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- 8. RESUME                      -->
+    <!-- ============================= -->
+    <section class="resume" id="resume">
+      <div class="container resume-inner">
+        <div class="resume-copy reveal-up">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Resume</p>
+          <h2 class="section-title">Everything on <span class="text-accent">one page.</span></h2>
+          <p>A concise summary of my education, backend project work, and technical
+            skill set — updated for my current MCA year.</p>
+          <a href="Fresher_FullStack_Developer_Resume.docx" class="btn btn-primary" download>
+            <span>Download PDF</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 21h14"/></svg>
+          </a>
+        </div>
+        <div class="resume-preview reveal-up delay-2">
+          <div class="resume-sheet">
+            <div class="sheet-line w-60"></div>
+            <div class="sheet-line w-40 accent"></div>
+            <div class="sheet-block"></div>
+            <div class="sheet-line w-80"></div>
+            <div class="sheet-line w-70"></div>
+            <div class="sheet-line w-50"></div>
+            <div class="sheet-block short"></div>
+            <div class="sheet-line w-90"></div>
+            <div class="sheet-line w-60"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- 9. CONTACT                     -->
+    <!-- ============================= -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Contact</p>
+          <h2 class="section-title">Let's build something <span class="text-accent">worth shipping.</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-form reveal-up" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <input type="text" id="name" name="name" placeholder=" " required>
+                <label for="name">Name</label>
+                <span class="field-error" data-for="name"></span>
+              </div>
+              <div class="form-field">
+                <input type="email" id="email" name="email" placeholder=" " required>
+                <label for="email">Email</label>
+                <span class="field-error" data-for="email"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <input type="text" id="subject" name="subject" placeholder=" " required>
+              <label for="subject">Subject</label>
+              <span class="field-error" data-for="subject"></span>
+            </div>
+            <div class="form-field">
+              <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+              <label for="message">Message</label>
+              <span class="field-error" data-for="message"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-side reveal-up delay-2">
+            <div class="contact-info-card">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:pratiksha.dubey@example.com">Piyapratiksha@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong>Location</strong>
+                <span>Kurukshetra, Haryana, India</span>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="#" class="social-btn" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.2 1.18.93-.26 1.92-.39 2.91-.39.99 0 1.98.13 2.91.39 2.22-1.49 3.2-1.18 3.2-1.18.63 1.59.23 2.76.11 3.05.75.81 1.2 1.84 1.2 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.8.55A11.51 11.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+              </a>
+              <a href="mailto:pratiksha.dubey@example.com" class="social-btn" aria-label="Send an email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z" stroke="none"/><path d="M22 6 12 13 2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================= -->
+  <!-- FOOTER                         -->
+  <!-- ============================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Pratiksha Dubey. Crafted line by line.</p>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
